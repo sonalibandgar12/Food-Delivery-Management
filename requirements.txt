@@ -1,0 +1,10 @@
+import numpy
+import pandas 
+import sklearn 
+import streamlit
+
+print("Numpy:", numpy.__version__)
+print("Pandas:", pandas.__version__)
+
+print("Scikit-learn:", sklearn.__version__)
+print("streamlit:",streamlit.__version__)
