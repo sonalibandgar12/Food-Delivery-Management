@@ -1,10 +1,5 @@
-import numpy
-import pandas 
-import sklearn 
-import streamlit
-
-print("Numpy:", numpy.__version__)
-print("Pandas:", pandas.__version__)
-
-print("Scikit-learn:", sklearn.__version__)
-print("streamlit:",streamlit.__version__)
+numpy==2.4.6
+pandas==3.0.3
+scikit-learn==1.9.0
+matplotlib==3.11.0
+streamlit==1.58.0
